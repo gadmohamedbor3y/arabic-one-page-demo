@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>متجر الورد - صفحة عربية سريعة</title>
-<meta name="description" content="نموذج صفحة واحدة بالعربية لمحل صغير: اسم المحل، صور، رقم هاتف، وزر واتساب. صفحة نموذجية لعرض التصميم.">
+<title>متجر الورد - صفحة عربية وإنجليزية سريعة</title>
+<meta name="description" content="نموذج صفحة واحدة بالعربي والإنجليزي لمحل صغير: اسم المحل، باقات، رقم هاتف، وزر واتساب. صفحة نموذجية لعرض التصميم.">
 <meta name="theme-color" content="#0f5132">
 <style>
 :root{--ink:#14231b;--muted:#5b6b62;--green:#0f5132;--green2:#177a4b;--gold:#c9a227;--cream:#fbf7f1;--card:#ffffff;--line:#e8e0d5}
@@ -15,23 +15,27 @@ body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-ap
 img,svg{max-width:100%;height:auto;display:block}
 .wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 18px}
 header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
 .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--green),var(--green2));display:grid;place-items:center;color:#fff;font-size:18px}
 .pill{font-size:12px;font-weight:700;color:var(--green);background:#e7f2ec;border:1px solid #cfe3d8;border-radius:999px;padding:4px 10px;white-space:nowrap}
+.lang{font:inherit;font-size:13px;font-weight:800;color:var(--green);background:#fff;border:1px solid #cfe3d8;border-radius:999px;padding:7px 14px;cursor:pointer;white-space:nowrap}
+.lang:active{transform:translateY(1px)}
+.headtools{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .hero{padding-top:34px;padding-bottom:10px}
 .hero h1{font-size:clamp(26px,7vw,44px);line-height:1.25;margin:0 0 12px;letter-spacing:-.2px}
 .hero p{margin:0 0 22px;color:var(--muted);font-size:18px;max-width:34em}
 .hero h1,.hero p,.stats span{min-width:0}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:17px;min-height:52px;max-width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:14px;padding:14px 20px;font-size:17px;min-height:52px;max-width:100%;border:0;font-family:inherit;cursor:pointer}
 .btn-wa{background:#25d366;color:#06301a;box-shadow:0 6px 18px rgba(37,211,102,.28)}
 .btn-tel{background:var(--green);color:#fff}
 .btn:active{transform:translateY(1px)}
 .stats{display:block;margin:22px 0 6px;color:var(--muted);font-size:15px}
 .stats span{display:block;margin:3px 0}
-@media(min-width:640px){.stats{display:flex;gap:22px;flex-wrap:wrap}.stats span{display:inline;margin:0}}
 .stats b{color:var(--ink);font-size:17px}
+.stats em{font-style:normal}
+@media(min-width:640px){.stats{display:flex;gap:22px;flex-wrap:wrap}.stats span{display:inline;margin:0}}
 section{padding-top:30px;padding-bottom:30px}
 h2{font-size:clamp(21px,4.4vw,28px);margin:0 0 16px}
 .grid{display:grid;gap:14px;grid-template-columns:1fr}
@@ -45,6 +49,13 @@ h2{font-size:clamp(21px,4.4vw,28px);margin:0 0 16px}
 .about{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
 .about ul{margin:10px 0 0;padding:0 18px 0 0;color:var(--muted)}
 .about li{margin:6px 0}
+[dir=ltr] .about ul{padding:0 0 0 18px}
+.order{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.field{margin:0 0 12px}
+.field label{display:block;font-size:14px;font-weight:700;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;max-width:100%;font:inherit;font-size:16px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink)}
+.field textarea{min-height:76px;resize:vertical}
+.hint{font-size:13px;color:var(--muted);margin:10px 0 0}
 footer{background:#0d2f20;color:#dbe9e1;margin-top:20px;padding:26px 0}
 footer a{color:#fff}
 .foot{display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between;font-size:15px}
@@ -55,55 +66,123 @@ footer a{color:#fff}
 </head>
 <body>
 <header><div class="wrap bar">
-<div class="brand"><span class="mark">و</span><span>متجر الورد</span></div>
-<span class="pill">صفحة نموذجية</span>
+<div class="brand"><span class="mark">و</span><span data-ar="متجر الورد" data-en="Rose Shop">متجر الورد</span></div>
+<div class="headtools">
+<span class="pill" data-ar="صفحة نموذجية" data-en="Sample page">صفحة نموذجية</span>
+<button id="langBtn" class="lang" type="button" data-ar="English" data-en="العربية" aria-label="Switch language">English</button>
+</div>
 </div></header>
 
 <main>
 <div class="wrap hero">
-<h1>ورد طازج يوصلك باب البيت في نفس اليوم</h1>
-<p>باقات للمناسبات والأعياد، توصيل داخل المدينة، وطلب مباشر على واتساب بدون تطبيق ولا تسجيل.</p>
+<h1 data-ar="ورد طازج يوصلك باب البيت في نفس اليوم" data-en="Fresh flowers at your door, the same day">ورد طازج يوصلك باب البيت في نفس اليوم</h1>
+<p data-ar="باقات للمناسبات والأعياد، توصيل داخل المدينة، وطلب مباشر على واتساب بدون تطبيق ولا تسجيل." data-en="Bouquets for occasions and holidays, delivery across the city, and ordering straight on WhatsApp with no app and no sign-up.">باقات للمناسبات والأعياد، توصيل داخل المدينة، وطلب مباشر على واتساب بدون تطبيق ولا تسجيل.</p>
 <div class="cta">
-<a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%82%D8%A9" rel="noopener">اطلب على واتساب</a>
-<a class="btn btn-tel" href="tel:+201000000000">اتصل الآن</a>
+<a class="btn btn-wa" href="https://wa.me/201000000000?text=%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%A8%D8%A7%D9%82%D8%A9" rel="noopener" data-ar="اطلب على واتساب" data-en="Order on WhatsApp">اطلب على واتساب</a>
+<a class="btn btn-tel" href="tel:+201000000000" data-ar="اتصل الآن" data-en="Call now">اتصل الآن</a>
 </div>
-<div class="stats"><span><b>٣ ساعات</b> متوسط التوصيل</span><span><b>٢٠٠+</b> طلب شهريا</span><span><b>٤.٩</b> تقييم العملاء</span></div>
+<div class="stats"><span><b data-ar="٣ ساعات" data-en="3 hours">٣ ساعات</b> <em data-ar="متوسط التوصيل" data-en="average delivery">متوسط التوصيل</em></span><span><b data-ar="٢٠٠+" data-en="200+">٢٠٠+</b> <em data-ar="طلب شهريا" data-en="orders a month">طلب شهريا</em></span><span><b data-ar="٤.٩" data-en="4.9">٤.٩</b> <em data-ar="تقييم العملاء" data-en="customer rating">تقييم العملاء</em></span></div>
 </div>
 
 <section><div class="wrap">
-<h2>ليه تشتري مننا</h2>
+<h2 data-ar="ليه تشتري مننا" data-en="Why buy from us">ليه تشتري مننا</h2>
 <div class="grid g3">
-<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>توصيل سريع</h3><p>بنوصل داخل المدينة في نفس اليوم، وبنجهز الطلب في أقل من ساعة.</p></div>
-<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10z"/></svg></div><h3>باقات للمناسبات</h3><p>بوكيهات أفراح وهدايا وتخرج، وبنكتب الكارت بالكلمة اللي تختارها.</p></div>
-<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M7 7h7a3 3 0 0 1 0 6H7h8a3 3 0 0 1 0 6H7"/></svg></div><h3>سعر واضح</h3><p>كل باقة بسعرها مكتوب، من غير مفاجآت ولا مصاريف مخفية.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v8H3zM14 10h4l3 3v2h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3 data-ar="توصيل سريع" data-en="Fast delivery">توصيل سريع</h3><p data-ar="بنوصل داخل المدينة في نفس اليوم، وبنجهز الطلب في أقل من ساعة." data-en="We deliver across the city the same day, and we prepare the order in under an hour.">بنوصل داخل المدينة في نفس اليوم، وبنجهز الطلب في أقل من ساعة.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-4.6-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.4-7 10-7 10z"/></svg></div><h3 data-ar="باقات للمناسبات" data-en="Occasion bouquets">باقات للمناسبات</h3><p data-ar="بوكيهات أفراح وهدايا وتخرج، وبنكتب الكارت بالكلمة اللي تختارها." data-en="Wedding, gift and graduation bouquets, with the card written in the exact words you choose.">بوكيهات أفراح وهدايا وتخرج، وبنكتب الكارت بالكلمة اللي تختارها.</p></div>
+<div class="card"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v18M7 7h7a3 3 0 0 1 0 6H7h8a3 3 0 0 1 0 6H7"/></svg></div><h3 data-ar="سعر واضح" data-en="Clear pricing">سعر واضح</h3><p data-ar="كل باقة بسعرها مكتوب، من غير مفاجآت ولا مصاريف مخفية." data-en="Every package shows its price up front, with no surprises and no hidden fees.">كل باقة بسعرها مكتوب، من غير مفاجآت ولا مصاريف مخفية.</p></div>
 </div>
 </div></section>
 
 <section><div class="wrap">
-<h2>أشهر الباقات</h2>
+<h2 data-ar="أشهر الباقات" data-en="Popular packages">أشهر الباقات</h2>
 <div class="grid g3">
-<div class="card"><div class="thumb"><svg viewBox="0 0 300 150" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7c9d3"/><stop offset="1" stop-color="#e0738f"/></linearGradient></defs><rect width="300" height="150" fill="url(#g1)"/><circle cx="150" cy="80" r="34" fill="#fff" opacity=".55"/><circle cx="112" cy="62" r="18" fill="#fff" opacity=".35"/><circle cx="190" cy="66" r="16" fill="#fff" opacity=".3"/></svg></div><h3>بوكيه كلاسيك</h3><p>ورد بلدي أحمر مع ورق أخضر.</p><div class="price">٣٥٠ جنيه</div></div>
-<div class="card"><div class="thumb"><svg viewBox="0 0 300 150" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9b8"/><stop offset="1" stop-color="#c9a227"/></linearGradient></defs><rect width="300" height="150" fill="url(#g2)"/><rect x="110" y="55" width="80" height="60" rx="8" fill="#fff" opacity=".5"/><path d="M110 55l40-22 40 22" fill="#fff" opacity=".65"/></svg></div><h3>بوكس هدية</h3><p>ورد مع شوكولاتة وكارت مكتوب.</p><div class="price">٦٥٠ جنيه</div></div>
-<div class="card"><div class="thumb"><svg viewBox="0 0 300 150" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe8dc"/><stop offset="1" stop-color="#177a4b"/></linearGradient></defs><rect width="300" height="150" fill="url(#g3)"/><path d="M150 40c22 18 34 32 34 48a34 34 0 0 1-68 0c0-16 12-30 34-48z" fill="#fff" opacity=".55"/></svg></div><h3>باقة أفراح</h3><p>تنسيق كامل للعروسين والمنصة.</p><div class="price">من ٢٠٠٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 150" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7c9d3"/><stop offset="1" stop-color="#e0738f"/></linearGradient></defs><rect width="300" height="150" fill="url(#g1)"/><circle cx="150" cy="80" r="34" fill="#fff" opacity=".55"/><circle cx="112" cy="62" r="18" fill="#fff" opacity=".35"/><circle cx="190" cy="66" r="16" fill="#fff" opacity=".3"/></svg></div><h3 data-ar="بوكيه كلاسيك" data-en="Classic bouquet">بوكيه كلاسيك</h3><p data-ar="ورد بلدي أحمر مع ورق أخضر." data-en="Local red roses with fresh green foliage.">ورد بلدي أحمر مع ورق أخضر.</p><div class="price" data-ar="٣٥٠ جنيه" data-en="EGP 350">٣٥٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 150" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9b8"/><stop offset="1" stop-color="#c9a227"/></linearGradient></defs><rect width="300" height="150" fill="url(#g2)"/><rect x="110" y="55" width="80" height="60" rx="8" fill="#fff" opacity=".5"/><path d="M110 55l40-22 40 22" fill="#fff" opacity=".65"/></svg></div><h3 data-ar="بوكس هدية" data-en="Gift box">بوكس هدية</h3><p data-ar="ورد مع شوكولاتة وكارت مكتوب." data-en="Flowers with chocolate and a written card.">ورد مع شوكولاتة وكارت مكتوب.</p><div class="price" data-ar="٦٥٠ جنيه" data-en="EGP 650">٦٥٠ جنيه</div></div>
+<div class="card"><div class="thumb"><svg viewBox="0 0 300 150" width="100%" height="100%" preserveAspectRatio="none"><defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cfe8dc"/><stop offset="1" stop-color="#177a4b"/></linearGradient></defs><rect width="300" height="150" fill="url(#g3)"/><path d="M150 40c22 18 34 32 34 48a34 34 0 0 1-68 0c0-16 12-30 34-48z" fill="#fff" opacity=".55"/></svg></div><h3 data-ar="باقة أفراح" data-en="Wedding package">باقة أفراح</h3><p data-ar="تنسيق كامل للعروسين والمنصة." data-en="Full styling for the couple and the venue.">تنسيق كامل للعروسين والمنصة.</p><div class="price" data-ar="من ٢٠٠٠ جنيه" data-en="from EGP 2,000">من ٢٠٠٠ جنيه</div></div>
 </div>
 </div></section>
 
 <section><div class="wrap"><div class="about">
-<h2>عن المحل</h2>
-<p>محل ورد صغير في القاهرة، شغال من ٢٠١٨. بنجهز الطلبات بإيدينا وبنوصلها بنفسنا عشان توصلك زي ما شوفتها.</p>
-<ul><li>مواعيد العمل: كل يوم من ١٠ صباحا لـ ١٠ مساء</li><li>التوصيل داخل القاهرة والجيزة</li><li>الطلب على واتساب أو بالتليفون</li></ul>
+<h2 data-ar="عن المحل" data-en="About the shop">عن المحل</h2>
+<p data-ar="محل ورد صغير في القاهرة، شغال من ٢٠١٨. بنجهز الطلبات بإيدينا وبنوصلها بنفسنا عشان توصلك زي ما شوفتها." data-en="A small flower shop in Cairo, running since 2018. We make every order by hand and deliver it ourselves, so it arrives exactly as you saw it.">محل ورد صغير في القاهرة، شغال من ٢٠١٨. بنجهز الطلبات بإيدينا وبنوصلها بنفسنا عشان توصلك زي ما شوفتها.</p>
+<ul>
+<li data-ar="مواعيد العمل: كل يوم من ١٠ صباحا لـ ١٠ مساء" data-en="Opening hours: every day, 10 am to 10 pm">مواعيد العمل: كل يوم من ١٠ صباحا لـ ١٠ مساء</li>
+<li data-ar="التوصيل داخل القاهرة والجيزة" data-en="Delivery inside Cairo and Giza">التوصيل داخل القاهرة والجيزة</li>
+<li data-ar="الطلب على واتساب أو بالتليفون" data-en="Order on WhatsApp or by phone">الطلب على واتساب أو بالتليفون</li>
+</ul>
+</div></div></section>
+
+<section><div class="wrap"><div class="order">
+<h2 data-ar="اطلب في دقيقة" data-en="Order in a minute">اطلب في دقيقة</h2>
+<form id="orderForm">
+<div class="field"><label for="fName" data-ar="الاسم" data-en="Name">الاسم</label><input id="fName" name="name" type="text" data-ph-ar="اكتب اسمك" data-ph-en="Your name" placeholder="اكتب اسمك"></div>
+<div class="field"><label for="fPack" data-ar="الباقة" data-en="Package">الباقة</label>
+<select id="fPack" name="pack">
+<option value="classic" data-ar="بوكيه كلاسيك - ٣٥٠ جنيه" data-en="Classic bouquet - EGP 350">بوكيه كلاسيك - ٣٥٠ جنيه</option>
+<option value="gift" data-ar="بوكس هدية - ٦٥٠ جنيه" data-en="Gift box - EGP 650">بوكس هدية - ٦٥٠ جنيه</option>
+<option value="wedding" data-ar="باقة أفراح - من ٢٠٠٠ جنيه" data-en="Wedding package - from EGP 2,000">باقة أفراح - من ٢٠٠٠ جنيه</option>
+</select></div>
+<div class="field"><label for="fDate" data-ar="يوم التوصيل" data-en="Delivery day">يوم التوصيل</label><input id="fDate" name="date" type="date"></div>
+<div class="field"><label for="fNote" data-ar="ملاحظات" data-en="Notes">ملاحظات</label><textarea id="fNote" name="note" data-ph-ar="مثال: التوصيل بعد ٦ المغرب، وكارت مكتوب عليه اسم" data-ph-en="Example: deliver after 6 pm, card signed with a name" placeholder="مثال: التوصيل بعد ٦ المغرب، وكارت مكتوب عليه اسم"></textarea></div>
+<button class="btn btn-wa" type="submit" data-ar="ابعت الطلب على واتساب" data-en="Send the order on WhatsApp">ابعت الطلب على واتساب</button>
+<p class="hint" data-ar="الزر بيفتح واتساب برسالة جاهزة فيها الطلب. مفيش تسجيل ولا دفع على الصفحة." data-en="The button opens WhatsApp with the order already written out. No sign-up and no payment on the page.">الزر بيفتح واتساب برسالة جاهزة فيها الطلب. مفيش تسجيل ولا دفع على الصفحة.</p>
+</form>
 </div></div></section>
 </main>
 
 <footer><div class="wrap">
 <div class="foot">
-<div><strong>متجر الورد</strong><br>القاهرة، مصر</div>
-<div>واتساب: <a href="https://wa.me/201000000000" rel="noopener">0100 000 0000</a></div>
-<div>تليفون: <a href="tel:+201000000000">0100 000 0000</a></div>
+<div><strong data-ar="متجر الورد" data-en="Rose Shop">متجر الورد</strong><br><span data-ar="القاهرة، مصر" data-en="Cairo, Egypt">القاهرة، مصر</span></div>
+<div><span data-ar="واتساب:" data-en="WhatsApp:">واتساب:</span> <a href="https://wa.me/201000000000" rel="noopener">0100 000 0000</a></div>
+<div><span data-ar="تليفون:" data-en="Phone:">تليفون:</span> <a href="tel:+201000000000">0100 000 0000</a></div>
 </div>
-<div class="sample">دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي: اتجاه من اليمين للشمال، تحميل سريع على الموبايل، وزر واتساب متوصل برقم. الأرقام والأسعار هنا مجرد مثال.</div>
+<div class="sample" data-ar="دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي: اتجاه صحيح للغتين، تحميل سريع على الموبايل، وزر واتساب متوصل برقم. الأرقام والأسعار هنا مجرد مثال." data-en="This is a sample page showing a one-page site in Arabic and English: correct direction for both languages, fast loading on a phone, and a WhatsApp button wired to a number. The numbers and prices here are examples only.">دي صفحة نموذجية لعرض شكل الصفحة الواحدة بالعربي والإنجليزي: اتجاه صحيح للغتين، تحميل سريع على الموبايل، وزر واتساب متوصل برقم. الأرقام والأسعار هنا مجرد مثال.</div>
 </div></footer>
 
-<a class="floatwa" href="https://wa.me/201000000000" rel="noopener">واتساب</a>
+<a class="floatwa" href="https://wa.me/201000000000" rel="noopener" data-ar="واتساب" data-en="WhatsApp">واتساب</a>
+
+<script>
+(function(){
+  var titles={ar:"متجر الورد - صفحة عربية وإنجليزية سريعة",en:"Rose Shop - fast Arabic and English one-page site"};
+  var descs={ar:"نموذج صفحة واحدة بالعربي والإنجليزي لمحل صغير: اسم المحل، باقات، رقم هاتف، وزر واتساب. صفحة نموذجية لعرض التصميم.",en:"Sample one-page site in Arabic and English for a small shop: name, packages, phone number and a WhatsApp button. A demo page showing the design."};
+  var lang="ar";
+  function apply(next){
+    lang=next;
+    var doc=document.documentElement;
+    doc.lang=next;
+    doc.dir=(next==="ar")?"rtl":"ltr";
+    document.title=titles[next];
+    var m=document.querySelector('meta[name="description"]');
+    if(m){m.setAttribute("content",descs[next]);}
+    var nodes=document.querySelectorAll("[data-ar][data-en]");
+    for(var i=0;i<nodes.length;i++){
+      var el=nodes[i];
+      el.textContent=el.getAttribute("data-"+next);
+    }
+    var phs=document.querySelectorAll("[data-ph-ar][data-ph-en]");
+    for(var j=0;j<phs.length;j++){
+      phs[j].setAttribute("placeholder",phs[j].getAttribute("data-ph-"+next));
+    }
+    var btn=document.getElementById("langBtn");
+    btn.setAttribute("aria-label",(next==="ar")?"Switch to English":"التبديل إلى العربية");
+  }
+  document.getElementById("langBtn").addEventListener("click",function(){
+    apply(lang==="ar"?"en":"ar");
+  });
+  document.getElementById("orderForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("fName").value.trim();
+    var pack=document.getElementById("fPack");
+    var packText=pack.options[pack.selectedIndex].getAttribute("data-"+lang);
+    var date=document.getElementById("fDate").value;
+    var note=document.getElementById("fNote").value.trim();
+    var lines=(lang==="ar")
+      ?["طلب باقة","الاسم: "+(name||"-"),"الباقة: "+packText,"يوم التوصيل: "+(date||"-"),"ملاحظات: "+(note||"-")]
+      :["Bouquet order","Name: "+(name||"-"),"Package: "+packText,"Delivery day: "+(date||"-"),"Notes: "+(note||"-")];
+    var url="https://wa.me/201000000000?text="+encodeURIComponent(lines.join("\n"));
+    window.open(url,"_blank","noopener");
+  });
+})();
+</script>
 </body>
 </html>
